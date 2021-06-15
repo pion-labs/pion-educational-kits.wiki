@@ -7,7 +7,30 @@ Os Kits PION Educacional foram desenvolvidos com foco nos estudantes do Ensino F
 
 Nas próximas seções, serão apresentados uma visão geral, instruções e detalhes técnicos de Hardware e Software dos Kits Educacionais PION.
 
-![](https://drive.google.com/file/d/1qZQg580O7dW9CgKZVbpJnbUQ_JVqoPOe/view?usp=sharing)
-
+![](https://firebasestorage.googleapis.com/v0/b/classroom-e67ad.appspot.com/o/Images%2FIMG_7396edited.JPG?alt=media&token=83349ec9-a336-493d-ac78-282293f86251)
 
 # Utilizando o **Kit PION Educacional** Pela Primeira Vez
+
+Equipados com um processador 32 Bits, os Kits Educacionais CanSat e CubeSat possuem a capacidade de coletar, processar, e visualizar dados de múltiplos sensores.
+
+1. **Retire** da caixa seu **Kit Educacional PION** e o posicione em um **local limpo com superfície não metálica**. Oriente seu Kit, de maneira que os Parafusos fiquem posicionados para cima.
+
+2. **Ligue** o dispostivo acionando a **chave de Liga / Desliga**. A chave está posicionada na Placa de Potência, localizada na primeira camada de placas. Se necessário, mova a estrutura de seu CanSat ou CubeSat para que tenha acesso a chave.
+
+3. Aguarde **confirmação Sonora e Luminosa pelo Kit**. Será possível ouvir uma Confirmação Sonora e alguns LEDs ficarão acesos.
+
+Com o **Kit ligado**, será possível se conectar a ele utilizando um **computador** ou **dispositivo móvel**, como um celular ou tablet.
+
+4. Pelo computador ou dispositivo móvel, procure as **redes Wi-Fi** disponíveis. O CanSat criará automaticamente uma rede chamada `PION Satélite + número de série`.
+
+5. Conecte-se a rede utilizando a senha: `meusatpion`.
+
+Após conectado, visualize o Painel de Coleta de Dados e Controle do seu satélite.
+
+6. Abra o navegador de internet do seu dispositivo e utilize o endereço `192.168.4.1`
+
+7. Automaticamente, um painel de dados será carregado, contendo todos os dados essenciais de seu kit.
+
+
+
+
