@@ -28,7 +28,7 @@ A Placa de sensores apresenta todos os sensores necessários para estudo e reali
 ### 3. Computador de Bordo
 É o coração do sistema, fornecendo todo o processamento, interface e armazenamento a partir de um microcontrolador de alta performance, um barramento completo de comunicação e um cartão de memória para armazenamento. A placa fornece interface USB para programação e Wi-Fi para troca de dados e conectividade.
 
-
+![](https://firebasestorage.googleapis.com/v0/b/classroom-e67ad.appspot.com/o/Images%2FComputador-de-Bordo.png?alt=media&token=95bd7746-44a6-4730-9faa-cb6fca09a9f5)
 
 ### 4. Placa de Interface
 Inclui indicadores sonoros e luminosos do tipo LED em cor branca e em RGB (vermelho, verde, e azul) que podem ser utilizados, pelo usuário, para visualização de ações pré-programadas. 
