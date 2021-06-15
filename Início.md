@@ -13,7 +13,7 @@ Nas próximas seções, serão apresentados uma visão geral, instruções e det
 
 Equipados com um processador 32 Bits, os Kits Educacionais CanSat e CubeSat possuem a capacidade de coletar, processar, e visualizar dados de múltiplos sensores.
 
-### Ligando o Kit
+### Ligando o satélite
 
 1. **Retire** da caixa seu **Kit Educacional PION** e o posicione em um **local limpo com superfície não metálica**. Oriente seu Kit, de maneira que os Parafusos fiquem posicionados para cima.
 
@@ -21,7 +21,7 @@ Equipados com um processador 32 Bits, os Kits Educacionais CanSat e CubeSat poss
 
 3. Aguarde **confirmação Sonora e Luminosa pelo Kit**. Será possível ouvir uma Confirmação Sonora e alguns LEDs ficarão acesos.
 
-### Conecte o Kit a um **computador** ou **dispositivo móvel**, como um celular ou tablet.
+### Conecte o kit a um **computador** ou **dispositivo móvel**, como um celular ou tablet.
 
 4. Pelo computador ou dispositivo móvel, procure as **redes Wi-Fi** disponíveis. O satélite criará automaticamente uma rede chamada `PION Satélite + número de série`.
 
