@@ -12,6 +12,8 @@ Quatro placas modulares permitem o funcionamento completo do Kit.
 ### 1. Placa de Potência
 Contém a bateria e todo o sistema responsável por gerir e disponibilizar a alimentação para o satélite. Um circuito carregador de baterias permite o carregamento a partir da interface USB, presente no Computador de Bordo. O sistema possui LEDs para indicação de processo e finalização de carregamento de bateria.
 
+![](https://firebasestorage.googleapis.com/v0/b/classroom-e67ad.appspot.com/o/Images%2FPotencia.png?alt=media&token=64940b98-30c2-42c0-9c1b-5c593322fba3)
+
 ### 2. Placa de Sensores
 A Placa de sensores apresenta todos os sensores necessários para estudo e realização das atividades e missões. Os sensores embarcados são capazes de medir parâmetros do ambiente.
 
