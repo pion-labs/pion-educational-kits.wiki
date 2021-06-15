@@ -5,3 +5,30 @@ A **eletrônica** é composta por um conjunto de **quatro placas empilháveis**.
 
 O sistema embarcado gerencia todas as atividades do hardware e proporciona a leitura, condicionamento e processamento de dados dos sensores embutidos, e  permitindo o acionamento de dispositivos de visualização. O kit inclui interface micro USB para gerenciamento e atualizações de firmware.
 
+# Placas modulares
+
+Quatro placas modulares permitem o funcionamento completo do Kit.
+
+### 1. Placa de Potência
+Contém a bateria e todo o sistema responsável por gerir e disponibilizar a alimentação para o satélite. Um circuito carregador de baterias permite o carregamento a partir da interface USB, presente no Computador de Bordo. O sistema possui LEDs para indicação de processo e finalização de carregamento de bateria.
+
+### 2. Placa de Sensores
+A Placa de sensores apresenta todos os sensores necessários para estudo e realização das atividades e missões. Os sensores embarcados são capazes de medir parâmetros do ambiente.
+
+* Sensor de Temperatura
+* Sensor de Pressão
+* Sensor de Gás Carbônico (CO2)
+* Sensor de Umidade
+* Sensor de Luminosidade
+* Giroscópio (3 eixos)
+* Magnetômetro (3 eixos)
+* Acelerômetro (3 eixos)
+
+
+### 3. Computador de Bordo
+É o coração do sistema, fornecendo todo o processamento, interface e armazenamento a partir de um microcontrolador de alta performance, um barramento completo de comunicação e um cartão de memória para armazenamento. A placa fornece interface USB para programação e Wi-Fi para troca de dados e conectividade.
+
+
+
+### 4. Placa de Interface
+Inclui indicadores sonoros e luminosos do tipo LED em cor branca e em RGB (vermelho, verde, e azul) que podem ser utilizados, pelo usuário, para visualização de ações pré-programadas. 
