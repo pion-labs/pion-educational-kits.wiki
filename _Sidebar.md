@@ -1,5 +1,5 @@
 ### [**Início**](https://github.com/pion-labs/pion-educational-kits/wiki) 
 ### [**Hardware**]()
-* [**Cansat**](https://github.com/pion-labs/pion-educational-kits/wiki)
-* [**Cubesat**](https://github.com/pion-labs/pion-educational-kits/wiki)
+* [**Cansat**]()
+* [**Cubesat**]()
 ### [**Software**]()
