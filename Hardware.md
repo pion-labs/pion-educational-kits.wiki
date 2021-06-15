@@ -26,6 +26,7 @@ A Placa de sensores apresenta todos os sensores necessários para estudo e reali
 * Magnetômetro (3 eixos)
 * Acelerômetro (3 eixos)
 
+![](https://firebasestorage.googleapis.com/v0/b/classroom-e67ad.appspot.com/o/Images%2FSensores.png?alt=media&token=04b89d10-3463-4c59-8ad2-cda6c6652b0d)
 
 ### 3. Computador de Bordo
 É o coração do sistema, fornecendo todo o processamento, interface e armazenamento a partir de um microcontrolador de alta performance, um barramento completo de comunicação e um cartão de memória para armazenamento. A placa fornece interface USB para programação e Wi-Fi para troca de dados e conectividade.
