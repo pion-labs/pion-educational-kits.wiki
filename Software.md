@@ -11,5 +11,4 @@ Há diversas formas de se programar um ESP32 e portanto, seu Kit Educacional PIO
 - ESP-IDF **(Recomendado para usuários avançados em ESP32)**
 
 ## Instalando o suporte para o seu Kit Educaional PION
-
- 
+![Suporte para Kit Educacional PION](https://firebasestorage.googleapis.com/v0/b/classroom-e67ad.appspot.com/o/Images%2FScreenshot%20from%202021-06-16%2019-29-15.png?alt=media&token=f1f210a5-7b6b-4524-8e7b-5aa54b1a3ba7)
