@@ -12,7 +12,7 @@ Há diversas formas de se programar um ESP32 e portanto, seu Kit Educacional PIO
 - Platform.Io para ESP32 + Bibliotecas dos Sensores
 - ESP-IDF **(Recomendado para usuários avançados em ESP32)**
 
-# Instalando o suporte para o seu Kit Educaional PION
+# Instalando o suporte para o seu Kit Educacional PION
 
 ![Suporte para Kit Educacional PION](https://firebasestorage.googleapis.com/v0/b/classroom-e67ad.appspot.com/o/Images%2Fpion-support.png?alt=media&token=13ad09f4-8693-4b98-89b1-0e92a732cc6d)
 
