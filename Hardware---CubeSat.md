@@ -2,6 +2,18 @@
 
 O PION CubeSat Educacional é composto por um conjunto de placas empilháveis e integradas a uma estrutura impressa em 3D, respeitando os limites geométricos de um CubeSat.
 
+| Especificação| Descrição |
+| --- |   :---:  |
+| Microcontrolador | ESP32 (32-Bit / Dual Core / 240 MHz) |
+| Tensão de Operação | 3.3 V |
+| Bateria | Li-Po 3.7V / 400mah |
+| Memória Flash | 4 Mb |
+| Armazenamento Externo | Cartão microSD até 16 Gb |
+| Wi-Fi| 802.11 b/g/n 2.4 GHz ~ 2.5 GHz  |
+| Interface de Programação| Micro USB  |
+
+# Diagrama de Pinos
+
 # Dimensões
 
 ## Dimensões - Estrutura 3D
