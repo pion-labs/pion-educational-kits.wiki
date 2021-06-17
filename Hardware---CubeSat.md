@@ -12,6 +12,19 @@ O PION CubeSat Educacional é composto por um conjunto de placas empilháveis e 
 | Wi-Fi| 802.11 b/g/n 2.4 GHz ~ 2.5 GHz  |
 | Interface de Programação| Micro USB  |
 
+| Sensores| Faixa de Operação|
+| --- |   :---:  |
+| Temperatura|  -40 a 125°C  |
+| Umidade|  0 - 100 %  |
+| Pressão|  300 - 1100 hPa |
+| Luminosidade|  0 - 100 % |
+| Gás Carbônico|  400 - 29206 ppm |
+| Giroscópio |  ±250, ±500, ±1000, e ±2000°/seg|
+| Acelerômetro | ±2g, ±4g, ±8g e ±16g |
+| Magnetômetro | ±4800 µT|
+| Nível de Bateria|  0 - 100 % |
+
+
 # Diagrama de Pinos
 
 # Dimensões
