@@ -29,7 +29,7 @@ Nas próximas tabelas, serão apresentados características gerais e detalhes t�
 
 # Diagrama de Pinos
 
-![](https://firebasestorage.googleapis.com/v0/b/classroom-e67ad.appspot.com/o/Images%2FCan_Pinout.png?alt=media&token=2517d53e-b3a5-4452-9da2-63b340b8f0f2)
+![](https://firebasestorage.googleapis.com/v0/b/classroom-e67ad.appspot.com/o/Images%2FCan_Pinout.png?alt=media&token=e728561c-075a-40c3-a7b3-085ee509dcb6)
 
 # Dimensões
 
