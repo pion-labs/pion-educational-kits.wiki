@@ -45,5 +45,5 @@ A estrutura do PION CubeSat Educacional foi projetada para acomodar, integrar e 
 
 As quatro placas inclusas no Kit educacional possuem as mesmas dimensões, permitindo o adequadro empilhamento e integração com a estrutura.
 
-![](https://firebasestorage.googleapis.com/v0/b/classroom-e67ad.appspot.com/o/Images%2FCube_Dimensions.png?alt=media&token=5f835a42-ad3f-4854-8025-0ba39f5db0d8)
+![](https://firebasestorage.googleapis.com/v0/b/classroom-e67ad.appspot.com/o/Images%2FCube_Dimensions.png?alt=media&token=083db1c0-953b-4bee-a7c7-0fa6f6ef8c81)
 
