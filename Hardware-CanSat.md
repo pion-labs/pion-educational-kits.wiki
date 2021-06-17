@@ -29,13 +29,18 @@ Nas próximas tabelas, serão apresentados características gerais e detalhes t�
 
 # Diagrama de Pinos
 
+Cada placa do CanSat possui três conectores empilháveis de 20 pinos. Os conectores tem por objetivo conectar, de maneira dinâmica, os diferentes subsistemas do CanSat, e permitir futuras customizações e/ou expansões. 
+
+Os conectores são dividos em 3 grupos, A, B e C, sendo que cada um possui uma pinagem única. 
+
+
 ![](https://firebasestorage.googleapis.com/v0/b/classroom-e67ad.appspot.com/o/Images%2FCan_Pinout.png?alt=media&token=e728561c-075a-40c3-a7b3-085ee509dcb6)
 
 # Dimensões
 
 ## Dimensões - Estrutura 3D
 
-A estrutura do PION CubeSat Educacional foi projetada para acomodar, integrar e proteger a eletrônica embarcada do Kit. Impressa em 3D com material PLA, a estrutura segue o formato padrão de um CubeSat 1U com dimensões de 10 x 10 x 10 cm.
+A estrutura do PION CanSat Educacional foi projetada para acomodar, integrar e proteger a eletrônica embarcada do Kit. Impressa em 3D com material PLA, a estrutura segue o formato padrão de um CubeSat 1U com dimensões de 10 x 10 x 10 cm.
 
 |   Dimensões Gerais |
 |:---    |
