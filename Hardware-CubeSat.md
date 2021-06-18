@@ -29,6 +29,8 @@ Nas próximas tabelas, serão apresentados características gerais e detalhes t�
 
 # Diagrama de Pinos
 
+![](https://firebasestorage.googleapis.com/v0/b/classroom-e67ad.appspot.com/o/Images%2FCube_Pinout.png?alt=media&token=7ebc6f8f-1420-4b99-8c8d-f49100fc4bd9)
+
 # Dimensões
 
 ## Dimensões - Estrutura 3D
