@@ -32,6 +32,8 @@ Cada placa do CubeSat possui um barramento de conectores empilháveis com 40 pin
 
 ![](https://firebasestorage.googleapis.com/v0/b/classroom-e67ad.appspot.com/o/Images%2FCube_Pinout.png?alt=media&token=7ebc6f8f-1420-4b99-8c8d-f49100fc4bd9)
 
+Além do barramento, o CubeSat possui uma área de expansão localizada placa de Computador de Bordo, permitindo maiores customizações.
+
 # Dimensões
 
 ## Dimensões - Estrutura 3D
