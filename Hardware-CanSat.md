@@ -48,8 +48,8 @@ Os conectores são dividos em 3 grupos, A, B e C, sendo que cada um possui uma p
 | 2 | VBAT - Tensão da Bateria| 12 | GPIO23 - VSPI MOSI| 
 | 3 | GPIO22 - I2C SCL | 13 | GND|
 | 4 | GPIO22 - I2C SCL| 14 | GND|
-| 5 | GPIO22 - I2C SDA| 15 | GND| 
-| 6 | GPIO22 - I2C SDA| 16 | GND|
+| 5 | GPIO21 - I2C SDA| 15 | GND| 
+| 6 | GPIO21 - I2C SDA| 16 | GND|
 | 7 | GPIO19 - VSPI MISO| 17 | GND|
 | 8 | GPIO19 - VSPI MISO| 18 | 3V3|
 | 9 | GPIO18 - VSPI SCK| 19 | 3V3|
@@ -78,13 +78,13 @@ Os conectores são dividos em 3 grupos, A, B e C, sendo que cada um possui uma p
 |  :---: |   :---:   | :---: |   :---:   |
 | 1 | GND| 11 | GPIO26 - ADC2_9 - DAC2 |
 | 2 | GND| 12 | GPIO4 - ADC2_0 | 
-| 3 | GND| 13 | GPIO35 - Sensor de Luminosidade |
+| 3 | GND| 13 | GPIO34 - Sensor de Luminosidade |
 | 4 | GND| 14 | GPIO5 - VSPI CS |
 | 5 | GPIO14 - ADC2_6| 15 | GPIO16 - UART2 RX | 
 | 6 | GPIO13 - ADC2_4 | 16 | GPI36 - ADC1_0  |
 | 7 | GPIO17 - UART2 TX | 17 | GPIO27 - ADC2_7 |
 | 8 | GND| 18 | GND|
-| 9 | GPIO2 - ADC2_2 | 19 | GND|
+| 9 | GPIO2 - ADC2_2| 19 | GND|
 | 10 | GPIO25 - Buzzer (Sirene)  | 20 | GND|
 
 </td></tr> </table>
