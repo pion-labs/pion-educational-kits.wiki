@@ -19,7 +19,7 @@ Equipados com um processador 32 Bits, os Kits Educacionais CanSat e CubeSat poss
 
 2. **Ligue** o dispostivo acionando a **chave de Liga / Desliga**. A chave está posicionada na Placa de Potência, localizada na primeira camada de placas. Se necessário, mova a estrutura de seu CanSat ou CubeSat para que tenha acesso a chave.
 
-3. Aguarde **confirmação Sonora e Luminosa pelo Kit**. Será possível ouvir uma Confirmação Sonora e alguns LEDs ficarão acesos.
+3. Aguarde a **confirmação Sonora e Luminosa pelo Kit**. Será possível ouvir uma confirmação sonora e alguns LEDs ficarão acesos.
 
 ### Conecte o kit a um **computador** ou **dispositivo móvel**, como um celular ou tablet.
 
