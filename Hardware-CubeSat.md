@@ -1,6 +1,6 @@
 # Especificações Técnicas
 
-O PION CubeSat Educacional é composto por um conjunto de placas empilháveis e integradas a uma estrutura impressa em 3D, respeitando os limites geométricos de um CubeSat.
+O `PION CubeSat Educacional` é composto por um conjunto de placas empilháveis e integradas a uma estrutura impressa em 3D, respeitando os limites geométricos de um CubeSat.
 
 Nas próximas tabelas, serão apresentados características gerais e detalhes técnicos relacionados ao Hardware do Cubesat Educacional.
 
