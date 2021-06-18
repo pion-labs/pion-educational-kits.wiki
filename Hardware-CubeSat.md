@@ -19,7 +19,7 @@ Nas próximas tabelas, serão apresentados características gerais e detalhes t�
 | Temperatura|  -40 a 125°C  |  0x40  | 
 | Umidade|  0 - 100 %  |  0x40  |
 | Pressão|  300 - 1100 hPa | 0x76  |
-| Luminosidade|  0 - 100 % | TBD  |
+| Luminosidade|  0 - 100 % | GPI34 |
 | Gás Carbônico|  400 - 29206 ppm |  0x5A  |
 | Giroscópio |  ±250, ±500, ±1000, e ±2000°/seg| 0x68  |
 | Acelerômetro | ±2g, ±4g, ±8g e ±16g | 0x68   |
@@ -30,11 +30,11 @@ Nas próximas tabelas, serão apresentados características gerais e detalhes t�
 # Diagrama de Pinos
 Cada placa do CubeSat possui um barramento de conectores empilháveis com 40 pinos. Os conectores tem por objetivo conectar, de maneira dinâmica, os diferentes subsistemas do CubeSat, e permitir futuras customizações e/ou expansões.
 
-![](https://firebasestorage.googleapis.com/v0/b/classroom-e67ad.appspot.com/o/Images%2FCube_Pinout.png?alt=media&token=5ff87eb7-97ae-4442-9f37-48f492604dd8)
+![](https://firebasestorage.googleapis.com/v0/b/classroom-e67ad.appspot.com/o/Images%2FCube_Pinout.png?alt=media&token=c97748f9-1377-4f86-bc6a-69e2087c1fb3)
 
 | Terminal | Descrição | Terminal | Descrição | Terminal | Descrição | Terminal | Descrição |
 |  :---: |   :---:   | :---: |   :---:   |   :---:   |   :---:   |   :---:   |   :---:   |
-| 1 | 3V3| 11 | N/C - Não Conectado| 21| N/C - Não Conectado| 31 | GPI34 - ADC1_6|
+| 1 | 3V3| 11 | N/C - Não Conectado| 21| N/C - Não Conectado| 31 | GPI34 - Sensor de Luminosidade|
 | 2 | 3V3| 12 | GPIO4 - ADC2_0| 22| N/C - Não Conectado| 32 | GPIO22 - I2C SCL|
 | 3 | GPIO19 - VSPI MISO| 13 | GPI35 - Sensor de Bateria| 23| GND| 33 | GND|
 | 4 | GPIO23 - VSPI MOSI| 14 | GPIO25 - Buzzer (Sirene)| 24| GND| 34 | GND|
