@@ -31,7 +31,9 @@ Nas próximas tabelas, serão apresentados características gerais e detalhes t�
 
 Cada placa do CanSat possui três conectores empilháveis de 20 pinos. Os conectores tem por objetivo conectar, de maneira dinâmica, os diferentes subsistemas do CanSat, e permitir futuras customizações e/ou expansões. 
 
-Os conectores são dividos em 3 grupos, A, B e C, sendo que cada um possui uma pinagem única. 
+Os conectores são dividos em 3 grupos, A, B e C, sendo que cada um possui uma pinagem única.
+
+
 
 ![](https://firebasestorage.googleapis.com/v0/b/classroom-e67ad.appspot.com/o/Images%2FCan_Pinout.png?alt=media&token=e728561c-075a-40c3-a7b3-085ee509dcb6)
 
@@ -41,51 +43,52 @@ Os conectores são dividos em 3 grupos, A, B e C, sendo que cada um possui uma p
 <tr><td>
 
 | Terminal | Descrição | Terminal | Descrição |
-|  :---: |   :---  | :---: |   :---  |
-| 1 | GPIO | 11 | GPIO |
-| 2 | GPIO | 12 | GPIO | 
-| 3 | GPIO | 13 | GPIO |
-| 4 | GPIO | 14 | GPIO |
-| 5 | GPIO | 15 | GPIO | 
-| 6 | GPIO | 16 | GPIO |
-| 7 | GPIO | 17 | GPIO |
-| 8 | GPIO | 18 | GPIO |
-| 9 | GPIO | 19 | GPIO |
-| 10 | GPIO | 20 | GPIO |
+|  :---: |   :---:   | :---: |   :---:   |
+| 1 | VBAT - Tensão da Bateria| 11 | GPIO23 - VSPI MOSI|
+| 2 | VBAT - Tensão da Bateria| 12 | GPIO23 - VSPI MOSI| 
+| 3 | GPIO22 - I2C SCL | 13 | GND|
+| 4 | GPIO22 - I2C SCL| 14 | GND|
+| 5 | GPIO22 - I2C SDA| 15 | GND| 
+| 6 | GPIO22 - I2C SDA| 16 | GND|
+| 7 | GPIO19 - VSPI MISO| 17 | GND|
+| 8 | GPIO19 - VSPI MISO| 18 | 3V3|
+| 9 | GPIO18 - VSPI SCK| 19 | 3V3|
+| 10 | GPIO18 - VSPI SCK| 20 | 3V3|
 
 </td><td>
 
 | Terminal | Descrição | Terminal | Descrição |
-|  :---: |   :---  | :---: |   :---  |
-| 1 | GPIO | 11 | GPIO |
-| 2 | GPIO | 12 | GPIO | 
-| 3 | GPIO | 13 | GPIO |
-| 4 | GPIO | 14 | GPIO |
-| 5 | GPIO | 15 | GPIO | 
-| 6 | GPIO | 16 | GPIO |
-| 7 | GPIO | 17 | GPIO |
-| 8 | GPIO | 18 | GPIO |
-| 9 | GPIO | 19 | GPIO |
-| 10 | GPIO | 20 | GPIO |
+|  :---: |   :---:   | :---: |   :---:   |
+| 1 | VBUS - 5V USB| 11 | GPI35 - Sensor de Bateria|
+| 2 | VBUS - 5V USB| 12 | GPI35 - Sensor de Bateria| 
+| 3 | VBUS - 5V USB| 13 | 3V3|
+| 4 | VBUS - 5V USB| 14 | GND|
+| 5 | GND| 15 | GND| 
+| 6 | GND| 16 | GND|
+| 7 | GND| 17 | GND|
+| 8 | GND| 18 | 3V3|
+| 9 | GND| 19 | 3V3|
+| 10 | GND| 20 | 3V3|
 
 </td>
 
 <td>
 
 | Terminal | Descrição | Terminal | Descrição |
-|  :---: |   :---  | :---: |   :---  |
-| 1 | GPIO | 11 | GPIO |
-| 2 | GPIO | 12 | GPIO | 
-| 3 | GPIO | 13 | GPIO |
-| 4 | GPIO | 14 | GPIO |
-| 5 | GPIO | 15 | GPIO | 
-| 6 | GPIO | 16 | GPIO |
-| 7 | GPIO | 17 | GPIO |
-| 8 | GPIO | 18 | GPIO |
-| 9 | GPIO | 19 | GPIO |
-| 10 | GPIO | 20 | GPIO |
+|  :---: |   :---:   | :---: |   :---:   |
+| 1 | GND| 11 | GPIO26 - ADC2_9 - DAC2 |
+| 2 | GND| 12 | GPIO4 - ADC2_0 | 
+| 3 | GND| 13 | GPIO35 - Sensor de Luminosidade |
+| 4 | GND| 14 | GPIO5 - VSPI CS |
+| 5 | GPIO14 - ADC2_6| 15 | GPIO16 - UART2 RX | 
+| 6 | GPIO13 - ADC2_4 | 16 | GPI36 - ADC1_0  |
+| 7 | GPIO17 - UART2 TX | 17 | GPIO27 - ADC2_7 |
+| 8 | GND| 18 | GND|
+| 9 | GPIO2 - ADC2_2 | 19 | GND|
+| 10 | GPIO25 - Buzzer (Sirene)  | 20 | GND|
 
 </td></tr> </table>
+
 # Dimensões
 
 ## Dimensões - Estrutura 3D
