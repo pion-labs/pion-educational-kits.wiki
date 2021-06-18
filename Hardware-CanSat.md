@@ -95,13 +95,14 @@ Os conectores são dividos em 3 grupos, A, B e C, sendo que cada um possui uma p
 
 ## Dimensões - Estrutura 3D
 
-A estrutura do PION CanSat Educacional foi projetada para acomodar, integrar e proteger a eletrônica embarcada do Kit. Impressa em 3D com material PLA, a estrutura segue o formato padrão de um CubeSat 1U com dimensões de 10 x 10 x 10 cm.
+A estrutura do PION CanSat Educacional foi projetada para acomodar, integrar e proteger a eletrônica embarcada do Kit. Impressa em 3D com material PLA, a estrutura segue o formato de um CanSat.
 
 |   Dimensões Gerais |
 |:---    |
 | **Comprimento:** 100 mm | 
-| **Diâmetro:** 65 mm    | 
- 
+| **Diâmetro:** 66 mm    | 
+
+![](https://firebasestorage.googleapis.com/v0/b/classroom-e67ad.appspot.com/o/Images%2FCan_Structure.png?alt=media&token=07910d55-afaf-46d5-9d46-a0e681d86a1c) 
 
 ## Dimensões - Placas
 
