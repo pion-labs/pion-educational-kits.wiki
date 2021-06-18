@@ -33,9 +33,63 @@ Cada placa do CanSat possui três conectores empilháveis de 20 pinos. Os conect
 
 Os conectores são dividos em 3 grupos, A, B e C, sendo que cada um possui uma pinagem única. 
 
-
 ![](https://firebasestorage.googleapis.com/v0/b/classroom-e67ad.appspot.com/o/Images%2FCan_Pinout.png?alt=media&token=e728561c-075a-40c3-a7b3-085ee509dcb6)
 
+### Conector A
+
+
+
+
+<table>
+<tr><th>Conector A </th><th>Conector B</th><th>Conector C</th></tr>
+<tr><td>
+
+| Terminal | Descrição | Terminal | Descrição |
+|  :---: |   :---  | :---: |   :---  |
+| 1 | GPIO | 11 | GPIO |
+| 2 | GPIO | 12 | GPIO | 
+| 3 | GPIO | 13 | GPIO |
+| 4 | GPIO | 14 | GPIO |
+| 5 | GPIO | 15 | GPIO | 
+| 6 | GPIO | 16 | GPIO |
+| 7 | GPIO | 17 | GPIO |
+| 8 | GPIO | 18 | GPIO |
+| 9 | GPIO | 19 | GPIO |
+| 10 | GPIO | 20 | GPIO |
+
+</td><td>
+
+| Terminal | Descrição | Terminal | Descrição |
+|  :---: |   :---  | :---: |   :---  |
+| 1 | GPIO | 11 | GPIO |
+| 2 | GPIO | 12 | GPIO | 
+| 3 | GPIO | 13 | GPIO |
+| 4 | GPIO | 14 | GPIO |
+| 5 | GPIO | 15 | GPIO | 
+| 6 | GPIO | 16 | GPIO |
+| 7 | GPIO | 17 | GPIO |
+| 8 | GPIO | 18 | GPIO |
+| 9 | GPIO | 19 | GPIO |
+| 10 | GPIO | 20 | GPIO |
+
+</td>
+
+<td>
+
+| Terminal | Descrição | Terminal | Descrição |
+|  :---: |   :---  | :---: |   :---  |
+| 1 | GPIO | 11 | GPIO |
+| 2 | GPIO | 12 | GPIO | 
+| 3 | GPIO | 13 | GPIO |
+| 4 | GPIO | 14 | GPIO |
+| 5 | GPIO | 15 | GPIO | 
+| 6 | GPIO | 16 | GPIO |
+| 7 | GPIO | 17 | GPIO |
+| 8 | GPIO | 18 | GPIO |
+| 9 | GPIO | 19 | GPIO |
+| 10 | GPIO | 20 | GPIO |
+
+</td></tr> </table>
 # Dimensões
 
 ## Dimensões - Estrutura 3D
