@@ -30,7 +30,7 @@ Nas próximas tabelas, serão apresentados características gerais e detalhes t�
 # Diagrama de Pinos
 Cada placa do CubeSat possui um barramento de conectores empilháveis com 40 pinos. Os conectores tem por objetivo conectar, de maneira dinâmica, os diferentes subsistemas do CubeSat, e permitir futuras customizações e/ou expansões.
 
-![](https://firebasestorage.googleapis.com/v0/b/classroom-e67ad.appspot.com/o/Images%2FCube_Pinout.png?alt=media&token=7ebc6f8f-1420-4b99-8c8d-f49100fc4bd9)
+![](https://firebasestorage.googleapis.com/v0/b/classroom-e67ad.appspot.com/o/Images%2FCube_Pinout.png?alt=media&token=5d895152-8b6b-4c6f-891b-855cf15e3f7f)
 
 Além do barramento, o CubeSat possui uma área de expansão localizada placa de Computador de Bordo, permitindo maiores customizações.
 
