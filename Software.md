@@ -4,7 +4,7 @@ O seu `Kit Educacional PION` possui em sua Placa Controladora de Bordo um microc
 
 As placas de desenvolvimento que possuem o módulo **ESP32** utilizam microcontroladores que estão sendo cada vez mais utilizados para fins acadêmicos e industriais, especialmente na Internet das Coisas. Sua grande quantidade de saídas e entradas, aliado as conexões Bluetooth e WiFi, permitem aplicações mais diversas e complexas.
 
-O código dos Kits Educacionais PION utiiliza do poder de processamento e da maior quantidade de núcleos do 
+O código dos Kits Educacionais PION utiiliza do poder de processamento e da maior quantidade de núcleos do microcontrolador
 
 Há diversas formas de se programar um ESP32 e portanto, seu Kit Educacional PION, dentre elas podemos citar:
 - IDE do Arduino com Instalação do Suporte para os Kits Educacionais PION **(Recomendado para todos os Usuários)**
