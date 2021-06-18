@@ -14,6 +14,8 @@ Nas próximas tabelas, serão apresentados características gerais e detalhes t�
 | Wi-Fi| 802.11 b/g/n 2.4 GHz ~ 2.5 GHz  |
 | Interface de Programação| Micro USB  |
 
+## Sensores
+
 | Sensores| Faixa de Operação| Endereço I2C|
 | --- |   :---:  |    :---:  |
 | Temperatura|  -40 a 125°C  |  0x40  | 
@@ -44,6 +46,8 @@ Cada placa do CubeSat possui um barramento de conectores empilháveis com 40 pin
 | 8 | GND| 18 | GPIO13 - ADC2_4| 28 | VBUS - 5V USB| 38 | GPIO5 - VSPI CS|
 | 9 | N/C - Não Conectado| 19 | GPIO16 - UART2 RX| 29 | N/C - Não Conectado| 39 | VBAT - Tensão da Bateria|
 | 10 | GPIO2 - ADC2_2| 20 | GPIO17 - UART2 TX| 30 | GPIO21 - I2C SDA| 40 | VBAT - Tensão da Bateria|
+
+## Expansão
 
 Além do barramento, o CubeSat possui uma área de expansão localizada placa de Computador de Bordo, permitindo maiores customizações.
 
