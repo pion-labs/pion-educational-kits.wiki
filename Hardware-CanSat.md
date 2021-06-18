@@ -14,17 +14,19 @@ Nas próximas tabelas, serão apresentados características gerais e detalhes t�
 | Wi-Fi| 802.11 b/g/n 2.4 GHz ~ 2.5 GHz  |
 | Interface de Programação| Micro USB  |
 
-| Sensores| Faixa de Operação|
-| --- |   :---:  |
-| Temperatura|  -40 a 125°C  |
-| Umidade|  0 - 100 %  |
-| Pressão|  300 - 1100 hPa |
-| Luminosidade|  0 - 100 % |
-| Gás Carbônico|  400 - 29206 ppm |
-| Giroscópio |  ±250, ±500, ±1000, e ±2000°/seg|
-| Acelerômetro | ±2g, ±4g, ±8g e ±16g |
-| Magnetômetro | ±4800 µT|
-| Nível de Bateria|  0 - 100 % |
+## Sensores
+
+| Sensores| Faixa de Operação| Endereço I2C|
+| --- |   :---:  |    :---:  |
+| Temperatura|  -40 a 125°C  |  0x40  | 
+| Umidade|  0 - 100 %  |  0x40  |
+| Pressão|  300 - 1100 hPa | 0x76  |
+| Luminosidade|  0 - 100 % | GPI34 |
+| Gás Carbônico|  400 - 29206 ppm |  0x5A  |
+| Giroscópio |  ±250, ±500, ±1000, e ±2000°/seg| 0x68  |
+| Acelerômetro | ±2g, ±4g, ±8g e ±16g | 0x68   |
+| Magnetômetro | ±4800 µT| 0x68   |
+| Nível de Bateria|  0 - 100 % | GPI35 |
 
 
 # Diagrama de Pinos
