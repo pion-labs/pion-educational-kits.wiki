@@ -35,7 +35,7 @@ Os conectores são dividos em 3 grupos, A, B e C, sendo que cada um possui uma p
 
 
 
-![](https://firebasestorage.googleapis.com/v0/b/classroom-e67ad.appspot.com/o/Images%2FCan_Pinout.png?alt=media&token=08fba6be-8df9-4f73-a4d3-3c1632ac966c)
+![](https://firebasestorage.googleapis.com/v0/b/classroom-e67ad.appspot.com/o/Images%2FCan_Pinout.png?alt=media&token=af59c395-4117-4231-a449-79afba5b9bc0)
 
 
 <table>
