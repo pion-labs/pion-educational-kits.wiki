@@ -1,6 +1,6 @@
 # Especificações Técnicas
 
-O PION CanSat Educacional é composto por um conjunto de placas empilháveis e integradas a uma estrutura impressa em 3D, respeitando os limites geométricos de um CanSat.
+O `PION CanSat Educacional` é composto por um conjunto de placas empilháveis e integradas a uma estrutura impressa em 3D, respeitando os limites geométricos de um CanSat.
 
 Nas próximas tabelas, serão apresentados características gerais e detalhes técnicos relacionados ao Hardware do CanSat Educacional.
 
@@ -34,8 +34,6 @@ Nas próximas tabelas, serão apresentados características gerais e detalhes t�
 Cada placa do CanSat possui três conectores empilháveis de 20 pinos. Os conectores tem por objetivo conectar, de maneira dinâmica, os diferentes subsistemas do CanSat, e permitir futuras customizações e/ou expansões. 
 
 Os conectores são dividos em 3 grupos, A, B e C, sendo que cada um possui uma pinagem única.
-
-
 
 ![](https://firebasestorage.googleapis.com/v0/b/classroom-e67ad.appspot.com/o/Images%2FCan_Pinout.png?alt=media&token=af59c395-4117-4231-a449-79afba5b9bc0)
 
@@ -102,11 +100,13 @@ A estrutura do PION CanSat Educacional foi projetada para acomodar, integrar e p
 | **Comprimento:** 100 mm | 
 | **Diâmetro:** 66 mm    | 
 
+A vista superior da estrutura central esta representada a seguir.
+
 ![](https://firebasestorage.googleapis.com/v0/b/classroom-e67ad.appspot.com/o/Images%2FCan_Structure.png?alt=media&token=07910d55-afaf-46d5-9d46-a0e681d86a1c) 
 
 ## Dimensões - Placas
 
-As quatro placas inclusas no Kit educacional possuem as mesmas dimensões, permitindo o adequadro empilhamento e integração com a estrutura.
+As quatro placas que compõem o Kit educacional possuem as mesmas dimensões, permitindo o adequadro empilhamento e integração com a estrutura.
 
 ![](https://firebasestorage.googleapis.com/v0/b/classroom-e67ad.appspot.com/o/Images%2FCan_Dimensions.png?alt=media&token=6962ac7b-37d8-4034-b735-3717fbda45db)
 
