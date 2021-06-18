@@ -14,6 +14,16 @@ Nas próximas tabelas, serão apresentados características gerais e detalhes t�
 | Wi-Fi| 802.11 b/g/n 2.4 GHz ~ 2.5 GHz  |
 | Interface de Programação| Micro USB  |
 
+## Limites de Operação
+
+| Parâmetro| Limites|
+| --- |   :---:  |
+| Tensão GPIO  | 3.3 V |
+| Corrente (3V3)| 600 mA |
+| Corrente (GPIO)| 30 mA |
+
+Para maiores informações, acesse o datasheet [ESP32](https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32d_esp32-wroom-32u_datasheet_en.pdf).
+
 ## Sensores
 
 | Sensores| Faixa de Operação| Endereço I2C|
