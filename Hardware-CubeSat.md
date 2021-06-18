@@ -65,6 +65,8 @@ A estrutura do PION CubeSat Educacional foi projetada para acomodar, integrar e 
 | **Largura:** 100 mm    | 
 | **Altura:** 100 mm    | 
 
+![](https://firebasestorage.googleapis.com/v0/b/classroom-e67ad.appspot.com/o/Images%2FCube_Structure.png?alt=media&token=1f0fb345-db9a-46ce-a21b-466399a87ed5)
+
 ## Dimensões - Placas
 
 As quatro placas inclusas no Kit educacional possuem as mesmas dimensões, permitindo o adequadro empilhamento e integração com a estrutura.
