@@ -3,3 +3,5 @@
 * [**Cansat**](https://github.com/pion-labs/pion-educational-kits/wiki/Hardware-CanSat)
 * [**Cubesat**](https://github.com/pion-labs/pion-educational-kits/wiki/Hardware-CubeSat)
 ### [**Software**](https://github.com/pion-labs/pion-educational-kits/wiki/Software)
+* [**Funções e Chamadas**](https://github.com/pion-labs/pion-educational-kits/wiki/Software-Docs)
+* [**Conceitos Avançados**](https://github.com/pion-labs/pion-educational-kits/wiki/Software-Advanced)
