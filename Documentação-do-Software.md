@@ -15,9 +15,8 @@ Todo o processamento de leitura dos sensores e controle de eventos como atuaçã
 - [float getAccelerometer(uint8_t)](https://github.com/pion-labs/pion-educational-kits/wiki/Documenta%C3%A7%C3%A3o-do-Software#float-getaccelerometeruint8_t)
 - [float getGyroscope(uint8_t)](https://github.com/pion-labs/pion-educational-kits/wiki/Documenta%C3%A7%C3%A3o-do-Software#float-getgyroscopeuint8_t)
 - [float getMagnetometer(uint8_t)](https://github.com/pion-labs/pion-educational-kits/wiki/Documenta%C3%A7%C3%A3o-do-Software#float-getmagnetometeruint8_t)
-- [void setRGB(uint8_t)]()
-- [void setLed(uint8_t)]()
-- [void setLed(uint8_t, uint8_t)]()
+- [void setRGB(uint8_t)](https://github.com/pion-labs/pion-educational-kits/wiki/Documenta%C3%A7%C3%A3o-do-Software#void-setrgbuint8_t)
+- [void setLed(uint8_t, uint8_t)](https://github.com/pion-labs/pion-educational-kits/wiki/Documenta%C3%A7%C3%A3o-do-Software#void-setleduint8_t-uint8_t)
 - [void buzzer(uint16_t)]()
 - [void doBeeps(uint8_t, uint16_t, uint16_t)]()
 - [void toggleSiren()]()
@@ -149,24 +148,83 @@ float aceleracaoZ = cubeSat.getAccelerometer(2);
 
 ```
 
+### `float float getGyroscope(uint8_t)`
+A função getGyroscope retorna um valor do tipo float correspondente a leitura do giroscópio triaxial. A medida, em  graus por segundo (graus/s), pode ser adqurida nos 3 eixos do sensor (X , Y e Z) e representa a velocidade angular em cada eixo.
+
+```C++
+// Realiza a leitura de velocidade angular no eixo X, em graus/s, e armazena em uma variável do tipo float.
+float velAngularX = canSat.getGyroscope(0);
+
+// Realiza a leitura de velocidade angular no eixo Y, em graus/s, e armazena em uma variável do tipo float.
+float velAngularY = canSat.getGyroscope(1);
+
+// Realiza a leitura de velocidade angular no eixo Z, em graus/s, e armazena em uma variável do tipo float.
+float velAngularZ = canSat.getGyroscope(2);
+
+```
+
+### `float float getMagnetometer(uint8_t)`
+A função getMagnetometer retorna um valor do tipo float correspondente a leitura do magnetômetro triaxial. A medida, em  micro Tesla (μT), pode ser adqurida nos 3 eixos do sensor (X , Y e Z) e representa a intensidade do campo magnético em cada eixo.
+
+```C++
+// Realiza a leitura de intensidade do campo magnético no eixo X, em μT, e armazena em uma variável do tipo float.
+float campoMagX= cubeSat.getMagnetometer(0);
+
+// Realiza a leitura de intensidade do campo magnético no eixo Y, em μT, e armazena em uma variável do tipo float.
+float campoMagY= cubeSat.getMagnetometer(1);
+
+// Realiza a leitura de intensidade do campo magnético no eixo Z, em μT, e armazena em uma variável do tipo float.
+float campoMagZ= cubeSat.getMagnetometer(2);
+
+```
+
 ### `void setRGB(uint8_t)`
-A função setRGB configura os LEDs RGB presentes na placa de interface de acordo com a cor definida pelo usuário. Essa cor pode ser definida ao se utilizar o nome da cor em letras maiúsculas ou o numero correspondente a cor como na TABELA a seguir.
+A função setRGB configura os LEDs RGB presentes na placa de interface de acordo com a cor definida pelo usuário. Essa cor pode ser definida ao se utilizar seu nome em letras maiúsculas* ou o numero correspondente a cor como na Tabela a seguir.
 
 | Nome| Valor|
-| --- |   :---:  |
+| --- | :---: |
 | OFF | 0 |
 | RED | 1 |
-| BLUE | 2 |
-| GREEN | 3 |
+| GREEN | 2 |
+| BLUE | 3 |
 | WHITE | 4 |
 | PINK | 5 |
 
 ```C++
 
-// Configura o RGB para a cor Azul
+// Configura os RGB para a cor Azul
 cubeSat.setRGB(BLUE);
 
-// Configura o RGB para Desligado
+// Configura os RGB para Desligado
 cubeSat.setRGB(OFF);
+
+```
+
+*As cores em maiúsculo definidas na tabela se apresentam em cor diferente quando reconhecidas pela IDE do Arduino.
+
+### `void setLed(uint8_t, uint8_t)`
+Essa função deve ser utilizada para configurar os 4x LEDs brancos de visualização, localizados na placa de Interface. O estado do LED deve ser defino como `HIGH` ou `LOW`, e seu endereço pode ser defino usando seu nome ou valor correspondente, como descrito na tabela a seguir.
+
+| Nome| Valor|
+| --- |   :---:  |
+| L1 | 1 |
+| L2 | 2 |
+| L3 | 3 |
+| L4 | 4 |
+
+```C++
+// Confiura o LED 1 ligado por 1 segundo, e o desliga logo em seguida.
+canSat.setLed(L1, HIGH);
+delay(1000);
+canSat.setLed(L1, LOW);
+
+// Confiura o LED 3 como ligado 
+canSat.setLed(3, HIGH);
+
+// Aciona todos os LEDs Branco
+canSat.setLed(ALL);
+
+// Desliga todos os LEDs Brancos
+canSat.setLed(ALL_OFF);
 
 ```
