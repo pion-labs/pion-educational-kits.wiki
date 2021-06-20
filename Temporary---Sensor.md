@@ -56,5 +56,34 @@ float aceleracaoY = cubeSat.getAccelerometer(1);
 // Realiza a leitura de aceleração no eixo Z, em m/s², e armazena em uma variável do tipo float.
 float aceleracaoZ = cubeSat.getAccelerometer(2);
 
+```
+
+### `float float getGyroscope(uint8_t)`
+A função getGyroscope retorna um valor do tipo float correspondente a leitura do giroscópio triaxial. A medida, em  graus por segundo (graus/s), pode ser adqurida nos 3 eixos do sensor (X , Y e Z) e representa a velocidade angular em cada eixo.
+
+```C++
+// Realiza a leitura de velocidade angular no eixo X, em graus/s, e armazena em uma variável do tipo float.
+float velAngularX = canSat.getGyroscope(0);
+
+// Realiza a leitura de velocidade angular no eixo Y, em graus/s, e armazena em uma variável do tipo float.
+float velAngularY = canSat.getGyroscope(1);
+
+// Realiza a leitura de velocidade angular no eixo Z, em graus/s, e armazena em uma variável do tipo float.
+float velAngularZ = canSat.getGyroscope(2);
+
+```
+
+### `float float getMagnetometer(uint8_t)`
+A função getMagnetometer retorna um valor do tipo float correspondente a leitura do magnetômetro triaxial. A medida, em  micro Tesla (μT), pode ser adqurida nos 3 eixos do sensor (X , Y e Z) e representa a intensidade do campo magnético em cada eixo.
+
+```C++
+// Realiza a leitura de intensidade do campo magnético no eixo X, em μT, e armazena em uma variável do tipo float.
+float campoMagX= cubeSat.getGyroscope(0);
+
+// Realiza a leitura de intensidade do campo magnético no eixo Y, em μT, e armazena em uma variável do tipo float.
+float campoMagY= cubeSat.getGyroscope(1);
+
+// Realiza a leitura de intensidade do campo magnético no eixo Z, em μT, e armazena em uma variável do tipo float.
+float campoMagZ= cubeSat.getGyroscope(2);
 
 ```
