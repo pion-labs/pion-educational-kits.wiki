@@ -4,7 +4,7 @@ A função getTemperature retorna um valor do tipo float correspondente a leitur
 ```C++
 // Realiza a leitura de Temperatura, em °C, e armazena em uma variável do tipo float.
 float temperatura = canSat.getTemperature();
-}
+
 ```
 
 ### `float getHumidity()`
@@ -13,7 +13,7 @@ A função getHumidity retorna um valor do tipo float correspondente a leitura d
 ```C++
 // Realiza a leitura de Umidade Relativa , em %, e armazena em uma variável do tipo float.
 float umidade = cubeSat.getHumidity();
-}
+
 ```
 
 ### `float getPressure()`
@@ -22,7 +22,7 @@ A função getPressure retorna um valor do tipo float correspondente a leitura d
 ```C++
 // Realiza a leitura de Pressão, Pa, e armazena em uma variável do tipo float.
 float pressãoAtm = canSat.getPressure();
-}
+
 ```
 
 ### `float getCO2Level()`
@@ -30,6 +30,31 @@ A função getCO2Level retorna um valor do tipo float correspondente a leitura d
 
 ```C++
 // Realiza a leitura de concentração de CO2, em ppm, e armazena em uma variável do tipo float.
-float pressãoAtm = cubeSat.getCO2Level();
-}
+float nivelCO2 = cubeSat.getCO2Level();
+
+```
+
+### `float getLuminosity()`
+A função getLuminosity retorna um valor do tipo float correspondente a leitura do sensor de luminosidade. A medida, em porcentagem (%), é proporcional a incidência luminosa no sensor.
+
+```C++
+// Realiza a leitura de incidência de luz, em %, e armazena em uma variável do tipo float.
+float luminosidade = canSat.getLuminosity();
+
+```
+
+### `float getAccelerometer(uint8_t)`
+A função getAccelerometer retorna um valor do tipo float correspondente a leitura do acelerômetro triaxial. A medida, em  metro por segundo ao quadrado (m/s²), pode ser adqurida nos 3 do sensor (X , Y e Z) e representa a aceleração sobre o sensor.
+
+```C++
+// Realiza a leitura de aceleração no eixo X, em m/s², e armazena em uma variável do tipo float.
+float aceleracaoX = cubeSat.getAccelerometer(0);
+
+// Realiza a leitura de aceleração no eixo Y, em m/s², e armazena em uma variável do tipo float.
+float aceleracaoY = cubeSat.getAccelerometer(1);
+
+// Realiza a leitura de aceleração no eixo Z, em m/s², e armazena em uma variável do tipo float.
+float aceleracaoZ = cubeSat.getAccelerometer(2);
+
+
 ```
