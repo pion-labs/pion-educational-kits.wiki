@@ -78,12 +78,12 @@ A função getMagnetometer retorna um valor do tipo float correspondente a leitu
 
 ```C++
 // Realiza a leitura de intensidade do campo magnético no eixo X, em μT, e armazena em uma variável do tipo float.
-float campoMagX= cubeSat.getGyroscope(0);
+float campoMagX= cubeSat.getMagnetometer(0);
 
 // Realiza a leitura de intensidade do campo magnético no eixo Y, em μT, e armazena em uma variável do tipo float.
-float campoMagY= cubeSat.getGyroscope(1);
+float campoMagY= cubeSat.getMagnetometer(1);
 
 // Realiza a leitura de intensidade do campo magnético no eixo Z, em μT, e armazena em uma variável do tipo float.
-float campoMagZ= cubeSat.getGyroscope(2);
+float campoMagZ= cubeSat.getMagnetometer(2);
 
 ```
