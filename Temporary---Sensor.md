@@ -44,7 +44,7 @@ float luminosidade = canSat.getLuminosity();
 ```
 
 ### `float getAccelerometer(uint8_t)`
-A função getAccelerometer retorna um valor do tipo float correspondente a leitura do acelerômetro triaxial. A medida, em  metro por segundo ao quadrado (m/s²), pode ser adqurida nos 3 do sensor (X , Y e Z) e representa a aceleração sobre o sensor.
+A função getAccelerometer retorna um valor do tipo float correspondente a leitura do acelerômetro triaxial. A medida, em  metro por segundo ao quadrado (m/s²), pode ser adqurida nos 3 eixos do sensor (X , Y e Z) e representa a aceleração sobre o sensor.
 
 ```C++
 // Realiza a leitura de aceleração no eixo X, em m/s², e armazena em uma variável do tipo float.
