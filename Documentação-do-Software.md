@@ -34,12 +34,12 @@ Todo o processamento de leitura dos sensores e controle de eventos como atuaçã
 ### `void init()`
 A função init deve sempre ser adicionada ao `void Setup()` de sua aplicação para inicializar seu CanSat ou CubeSat. Essa função inicializará todos os subsistemas necessários para a utilização do seu CanSat ou CubeSat.
 
-> `#include "PION_System.h"
+    `#include "PION_System.h"
 
-> System canSat;
+    System canSat;
 
-> void setup(){
->   // Inicializa seu CanSat, e a serial    
->   canSat.init();
-> }
-> `
+    void setup(){
+      // Inicializa seu CanSat, e a serial    
+      canSat.init();
+    }
+    `
