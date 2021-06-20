@@ -5,19 +5,19 @@ Toda a bibliteca `PION_System.h` que deve ser utilizada para acesso as funções
 Todo o processamento de leitura dos sensores e controle de eventos como atuação de LED's e do BUZZER são comandados em segundo plano em tarefas em paralelo ao `void loop()` do Arduino, sendo necessário ao usuário apenas acessar a algumas funções listadas a seguir:
 
 - [void init()](https://github.com/pion-labs/pion-educational-kits/wiki/Documenta%C3%A7%C3%A3o-do-Software#void-init)
-- [void initNoNetwork()]()
-- [uint8_t battery]()
-- [float getTemperature()]()
-- [float getHumidity()]()
-- [float getPressure()]()
-- [float getCO2Level()]()
-- [float getLuminosity()]()
-- [float getAccelerometer(uint8_t)]()
+- [void initNoNetwork()](https://github.com/pion-labs/pion-educational-kits/wiki/Documenta%C3%A7%C3%A3o-do-Software#void-initnonetwork)
+- [uint8_t getBattery](https://github.com/pion-labs/pion-educational-kits/wiki/Documenta%C3%A7%C3%A3o-do-Software#uint8_t-getbattery)
+- [float getTemperature()](https://github.com/pion-labs/pion-educational-kits/wiki/Documenta%C3%A7%C3%A3o-do-Software#float-gettemperature)
+- [float getHumidity()](https://github.com/pion-labs/pion-educational-kits/wiki/Documenta%C3%A7%C3%A3o-do-Software#float-gethumidity)
+- [float getPressure()](https://github.com/pion-labs/pion-educational-kits/wiki/Documenta%C3%A7%C3%A3o-do-Software#float-getpressure)
+- [float getCO2Level()](https://github.com/pion-labs/pion-educational-kits/wiki/Documenta%C3%A7%C3%A3o-do-Software#float-getco2level)
+- [float getLuminosity()](https://github.com/pion-labs/pion-educational-kits/wiki/Documenta%C3%A7%C3%A3o-do-Software#float-getluminosity)
+- [float getAccelerometer(uint8_t)](https://github.com/pion-labs/pion-educational-kits/wiki/Documenta%C3%A7%C3%A3o-do-Software#float-getaccelerometer)
 - [float getGyroscope(uint8_t)]()
 - [float getMagnetometer(uint8_t)]()
 - [void setRGB(uint8_t)]()
 - [void setLed(uint8_t)]()
-- [void setLed(uint8_t,uint8_t)]()
+- [void setLed(uint8_t, uint8_t)]()
 - [void buzzer(uint16_t)]()
 - [void doBeeps(uint8_t, uint16_t, uint16_t)]()
 - [void toggleSiren()]()
@@ -28,6 +28,23 @@ Todo o processamento de leitura dos sensores e controle de eventos como atuaçã
 - [void toggleSD()]()
 - [void createLogOnSD()]()
 - [void logOnSDFile()]()
+
+## Objeto `System`
+
+Após ter incluído a biblioteca em seu código com a chamada `#include "PION_System.h"` você precisa inicializar um objeto para a classe `System`. Para isso, recomenda-se que inicialize-a com um objeto de nome canSat ou cubeSat de acordo com o modelo que estiver utilizando. No entanto, não há nenhum problema em utilizar outras palavras para essa definição.
+
+```C++
+#include "PION_System.h"
+
+System canSat;
+// ou
+System cubeSat;
+
+void setup(){
+  // Inicializa seu CanSat, e seus periféricos    
+  canSat.init();
+}
+```
 
 ## Funções
 
@@ -40,7 +57,95 @@ A função init deve sempre ser adicionada ao `void Setup()` de sua aplicação 
 System canSat;
 
 void setup(){
-  // Inicializa seu CanSat, e a serial    
+  // Inicializa seu CanSat, e seus periféricos  
   canSat.init();
 }
+```
+
+### `void initNoNetwork()`
+De maneira análoga a função `init()`, `initNoNetwork()` deve sempre ser adicionada ao `void Setup()` de sua aplicação para inicializar seu CanSat ou CubeSat sem a utilização da WiFi.
+
+```C++
+#include "PION_System.h"
+
+System canSat;
+
+void setup(){
+  // Inicializa seu CanSat, e seus periféricos 
+  canSat.initNoNetwork();
+}
+```
+
+### `uint8_t getBattery`
+
+Essa função retorna o valor inteiro da bateria do seu cansat ou cubesat normalizado de 0% a 100%.
+
+```C++
+
+int bateria = canSat.getBattery();
+// ou
+uint8_t bateria = canSat.getBattery();
+
+```
+***`uint8_t` é utlizado para economia de espaço, no entanto, pode-se utilizar um `int` para recepção do valor** 
+
+### `float getTemperature()`
+A função getTemperature retorna um valor do tipo float correspondente a leitura do sensor de temperatura. A unidade de medida padrão é em graus Celsius (°C).
+
+```C++
+// Realiza a leitura de Temperatura, em °C, e armazena em uma variável do tipo float.
+float temperatura = canSat.getTemperature();
+
+```
+
+### `float getHumidity()`
+A função getHumidity retorna um valor do tipo float correspondente a leitura do sensor de humidade. A medida, em porcentagem (%), corresponde a umidade relativa do ar, calculada pela razão entre o percentual de água que existe no ar e o percentual de saturação. 
+
+```C++
+// Realiza a leitura de Umidade Relativa , em %, e armazena em uma variável do tipo float.
+float umidade = cubeSat.getHumidity();
+
+```
+
+### `float getPressure()`
+A função getPressure retorna um valor do tipo float correspondente a leitura do sensor de pressão atmosférica. A unidade de medida padrão é em Pascal (Pa).
+
+```C++
+// Realiza a leitura de Pressão, Pa, e armazena em uma variável do tipo float.
+float pressãoAtm = canSat.getPressure();
+
+```
+
+### `float getCO2Level()`
+A função getCO2Level retorna um valor do tipo float correspondente a leitura do sensor de concetração de CO2. A medida, em partes por milhão (ppm), representa a concentração equivalente de dióxido de carbono (CO2) no ambiente entorno.
+
+```C++
+// Realiza a leitura de concentração de CO2, em ppm, e armazena em uma variável do tipo float.
+float nivelCO2 = cubeSat.getCO2Level();
+
+```
+
+### `float getLuminosity()`
+A função getLuminosity retorna um valor do tipo float correspondente a leitura do sensor de luminosidade. A medida, em porcentagem (%), é proporcional a incidência luminosa no sensor.
+
+```C++
+// Realiza a leitura de incidência de luz, em %, e armazena em uma variável do tipo float.
+float luminosidade = canSat.getLuminosity();
+
+```
+
+### `float getAccelerometer(uint8_t)`
+A função getAccelerometer retorna um valor do tipo float correspondente a leitura do acelerômetro triaxial. A medida, em  metro por segundo ao quadrado (m/s²), pode ser adqurida nos 3 eixos do sensor (X , Y e Z) e representa a aceleração sobre o sensor.
+
+```C++
+// Realiza a leitura de aceleração no eixo X, em m/s², e armazena em uma variável do tipo float.
+float aceleracaoX = cubeSat.getAccelerometer(0);
+
+// Realiza a leitura de aceleração no eixo Y, em m/s², e armazena em uma variável do tipo float.
+float aceleracaoY = cubeSat.getAccelerometer(1);
+
+// Realiza a leitura de aceleração no eixo Z, em m/s², e armazena em uma variável do tipo float.
+float aceleracaoZ = cubeSat.getAccelerometer(2);
+
+
 ```
