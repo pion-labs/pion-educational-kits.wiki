@@ -87,3 +87,30 @@ float campoMagY= cubeSat.getMagnetometer(1);
 float campoMagZ= cubeSat.getMagnetometer(2);
 
 ```
+
+### `void setLed(uint8_t, uint8_t)`
+Essa função deve ser utilizada para configurar os 4x LEDs brancos de visualização, localizados na placa de Interface. O estado do LED deve ser defino como `HIGH `ou `LOW`, e seu endereço pode ser defino usando seu nome ou valor correspondente, como descrito na tabela a seguir.
+
+| Nome| Valor|
+| --- |   :---:  |
+| L1 | 1 |
+| L2 | 2 |
+| L3 | 3 |
+| L4 | 4 |
+
+```C++
+// Confiura o LED 1 ligado por 1 segundo, e o desliga logo em seguida.
+canSat.setLed(L1, HIGH);
+delay(1000);
+canSat.setLed(L1, LOW);
+
+// Confiura o LED 3 como ligado 
+canSat.setLed(3, HIGH);
+
+// Aciona todos os LEDs Branco
+canSat.setLed(ALL);
+
+// Desliga todos os LEDs Brancos
+canSat.setLed(ALL_OFF);
+
+```
