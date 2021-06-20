@@ -4,13 +4,19 @@ O seu `Kit Educacional PION` possui em sua Placa Controladora de Bordo um microc
 
 As placas de desenvolvimento que possuem o módulo **ESP32** utilizam microcontroladores que estão sendo cada vez mais utilizados para fins acadêmicos e industriais, especialmente na Internet das Coisas. Sua grande quantidade de saídas e entradas, aliado as conexões Bluetooth e WiFi, permitem aplicações mais diversas e complexas.
 
-O código dos Kits Educacionais PION utiiliza do poder de processamento e da maior quantidade de núcleos do microcontrolador **ESP32** para executar todas as funções de Housekeeping e controle do seu Kit nas chamadas Threads do sistema operacional de tempo real FreeRTOS, tudo isso pode ser facilmente acessado e foi facilitado para o usuário por meio da biblioteca `PION_System.h` que é instalada junto com o suporte recomendado para a IDE do Arduino. Para ler a documentação, [clique aqui](https://github.com/pion-labs/pion-educational-kits/wiki/Documentação-do-Software).
+O código dos Kits Educacionais PION utiiliza do poder de processamento e da maior quantidade de núcleos do microcontrolador **ESP32** para executar todas as funções de Housekeeping e controle do seu Kit nas chamadas Threads do sistema operacional de tempo real FreeRTOS, tudo isso pode ser facilmente acessado e foi facilitado para o usuário por meio da biblioteca `PION_System.h` que é instalada junto com o suporte recomendado para o Ambiente de Desenvolvimento(IDE) do Arduino. Para ler a documentação de como utilizar as funções da biblioteca, [clique aqui](https://github.com/pion-labs/pion-educational-kits/wiki/Documentação-do-Software). Para saber como realizar a instação do suporte siga as intruções abaixo.
 
 Há diversas formas de se programar um ESP32 e portanto, seu Kit Educacional PION, dentre elas podemos citar:
 - IDE do Arduino com Instalação do Suporte para os Kits Educacionais PION **(Recomendado para todos os Usuários)**
 - IDE do Arduino com Instalação do Suporte ao ESP32 + Bibliotecas dos sensores
 - Platform.Io para ESP32 + Bibliotecas dos Sensores
 - ESP-IDF **(Recomendado para usuários avançados em ESP32)**
+
+# Instalação do Ambiente de Desenvolvimento(IDE) do Arduino
+
+Antes de instalar a "Board" ou "Placa" `Pion Educational Kits` no seu Arduino 1.8.x ou superior, certifique-se de que você tem o Ambiente de Desenvolvimento(IDE) do Arduino instalado em seu computador, se não:
+
+### [Faça aqui o Download da IDE do Arduino](https://www.arduino.cc/en/software)
 
 # Instalando o suporte para o seu Kit Educacional PION
 
