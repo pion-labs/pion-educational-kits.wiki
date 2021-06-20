@@ -4,7 +4,7 @@ O seu `Kit Educacional PION` possui em sua Placa Controladora de Bordo um microc
 
 As placas de desenvolvimento que possuem o módulo **ESP32** utilizam microcontroladores que estão sendo cada vez mais utilizados para fins acadêmicos e industriais, especialmente na Internet das Coisas. Sua grande quantidade de saídas e entradas, aliado as conexões Bluetooth e WiFi, permitem aplicações mais diversas e complexas.
 
-O código dos Kits Educacionais PION utiiliza do poder de processamento e da maior quantidade de núcleos do microcontrolador
+O código dos Kits Educacionais PION utiiliza do poder de processamento e da maior quantidade de núcleos do microcontrolador **ESP32** para executar todas as funções de Housekeeping e controle do seu Kit nas chamadas Threads do sistema operacional de tempo real FreeRTOS, tudo isso pode ser facilmente acessado e foi facilitado para o usuário por meio da biblioteca `PION_System.h` que é instalada junto com o suporte recomendado para a IDE do Arduino. Para ler a documentação, [clique aqui](https://github.com/pion-labs/pion-educational-kits/wiki/Documentação-do-Software).
 
 Há diversas formas de se programar um ESP32 e portanto, seu Kit Educacional PION, dentre elas podemos citar:
 - IDE do Arduino com Instalação do Suporte para os Kits Educacionais PION **(Recomendado para todos os Usuários)**
@@ -80,4 +80,4 @@ A partir desse momento você já pode começar com o seu desenvolvimento seguind
 
 ### Documentação
 
-[Clique aqui para começar a ler a documentação](https://github.com/pion-labs/pion-educational-kits/wiki)
+[Clique aqui para começar a ler a documentação](https://github.com/pion-labs/pion-educational-kits/wiki/Documentação-do-Software)
