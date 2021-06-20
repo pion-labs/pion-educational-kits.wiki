@@ -147,5 +147,26 @@ float aceleracaoY = cubeSat.getAccelerometer(1);
 // Realiza a leitura de aceleração no eixo Z, em m/s², e armazena em uma variável do tipo float.
 float aceleracaoZ = cubeSat.getAccelerometer(2);
 
+```
+
+### `void setRGB(uint8_t)`
+A função setRGB configura os LEDs RGB presentes na placa de interface de acordo com a cor definida pelo usuário. Essa cor pode ser definida ao se utilizar o nome da cor em letras maiúsculas ou o numero correspondente a cor como na TABELA a seguir.
+
+| Nome| Valor|
+| --- |   :---:  |
+| OFF | 0 |
+| RED | 1 |
+| BLUE | 2 |
+| GREEN | 3 |
+| WHITE | 4 |
+| PINK | 5 |
+
+```C++
+
+// Configura o RGB para a cor Azul
+cubeSat.setRGB(BLUE);
+
+// Configura o RGB para Desligado
+cubeSat.setRGB(OFF);
 
 ```
