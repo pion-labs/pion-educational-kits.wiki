@@ -22,11 +22,11 @@ Todo o processamento de leitura dos sensores e controle de eventos como atuaçã
 - [void toggleSiren()](https://github.com/pion-labs/pion-educational-kits/wiki/Documenta%C3%A7%C3%A3o-do-Software#void-togglesiren)
 - [SirenState_t getSirenState()](https://github.com/pion-labs/pion-educational-kits/wiki/Documenta%C3%A7%C3%A3o-do-Software#sirenstate_t-getsirenstate)
 - [uint32_t getSerialNumber()](https://github.com/pion-labs/pion-educational-kits/wiki/Documenta%C3%A7%C3%A3o-do-Software#uint32_t-getserialnumber)
-- [SDStatus_t getSDStatus()]()
-- [void createSDLogTask()]()
-- [void toggleSD()]()
-- [void createLogOnSD()]()
-- [void logOnSDFile()]()
+- [SDStatus_t getSDStatus()](https://github.com/pion-labs/pion-educational-kits/wiki/Documenta%C3%A7%C3%A3o-do-Software#sdstatus_t-getsdstatus)
+- [void createSDLogTask()](https://github.com/pion-labs/pion-educational-kits/wiki/Documenta%C3%A7%C3%A3o-do-Software#void-createsdlogtask)
+- [void toggleSD()](https://github.com/pion-labs/pion-educational-kits/wiki/Documenta%C3%A7%C3%A3o-do-Software#void-togglesd)
+- [void createLogOnSD()](https://github.com/pion-labs/pion-educational-kits/wiki/Documenta%C3%A7%C3%A3o-do-Software#void-createlogonsd)
+- [void logOnSDFile()](https://github.com/pion-labs/pion-educational-kits/wiki/Documenta%C3%A7%C3%A3o-do-Software#void-logonsdfile)
 
 ## Objeto `System`
 
@@ -326,5 +326,40 @@ void loop(){
   cubeSat.toggleSD();
 }
 ```
-Verifique os [Conceitos Avaçados]() para modificar a função que define o que é armazenado pelo sistema.
+Verifique os [Conceitos Avaçados](https://) para modificar a função que define o que é armazenado pelo sistema.
 
+
+### `void createLogOnSD()`
+
+Essa função somente deve ser utilizada quando você deseja utilizar o armazenamento de dados. Ela deve estar no seu `void setup()` para criar o arquivo em seu cartão SD onde será realizado o armazenamento. 
+
+**Atenção:** Essa função apenas inicializa o arquivo de armazenamento, para começar a gravação utilize a função [void logOnSDFile()](https://github.com/pion-labs/pion-educational-kits/wiki/Documenta%C3%A7%C3%A3o-do-Software/_edit#void-logonsdfile)
+
+```C++
+void setup(){
+  // Inicializa seu cubeSat, e seus periféricos  
+  cubeSat.init();
+  cubeSat.createLogOnSD();
+}
+```
+Verifique os [Conceitos Avaçados](https://github.com/pion-labs/pion-educational-kits/wiki/Conceitos-Avaçados) para modificar a função que define o que é armazenado pelo sistema e o cabeçalho do seu arquivo.
+
+### `void logOnSDFile()`
+
+Essa função somente deve ser utilizada se você já utilizou `createLogOnSD()` no seu `void setup()`. Ela adiciona uma nova linha ao arquivo que foi criado anteriormente com a chamada da função `createLogOnSD()`.
+
+**Atenção:** Verifique os [Conceitos Avaçados](https://github.com/pion-labs/pion-educational-kits/wiki/Conceitos-Avaçados) para modificar a função que define o que é armazenado pelo sistema e adicionar seus dados.
+
+```C++
+void setup(){
+  // Inicializa seu cubeSat, e seus periféricos  
+  cubeSat.init();
+  cubeSat.createLogOnSD();
+}
+
+void loop(){
+  // Salva uma nova linha com dados no seu arquivo a cada 1000 millisegundos ou 1 segundo
+  cubeSat.logOnSDFile();
+  delay(1000);
+}
+```
