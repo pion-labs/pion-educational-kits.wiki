@@ -174,7 +174,7 @@ A função getSDStatus deve ser utilizada para retornar o estado atual da cartã
 | SD_ERROR | 3 | Erro no cartão μSD
 
 ```C++
-// Retorna o estado atual da sirene e armazena em uma variável do tipo int.
+// Retorna o estado atual do cartão uSD e armazena em uma variável do tipo int.
 int estadoSD = cubeSat.getSDStatus();
 ```
 
