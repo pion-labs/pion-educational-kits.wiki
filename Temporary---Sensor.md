@@ -163,6 +163,20 @@ A função getSerialNumber deve ser utilizada para retornar um valor do tipo flo
 // Retorna o número de série do kit e armazena em uma variável do tipo long.
 long numSerie= canSat.getSerialNumber();
 ```
+### `SDStatus_t getSDStatus()`
+A função getSDStatus deve ser utilizada para retornar o estado atual da cartão SD. A tabela a seguir descreve todos as condições possíveis.
+
+| Nome| Valor| Descrição|
+| --- |   :---:  | :---:|
+| NO_SD | 0 | Cartão μSD não conectado ou não reconhecido
+| SD_CONNECTED | 1 | Cartão μSD Conectado
+| SD_RECORDING | 2 | Cartão μSD em armazenamento
+| SD_ERROR | 3 | Erro no cartão μSD
+
+```C++
+// Retorna o estado atual da sirene e armazena em uma variável do tipo int.
+int estadoSD = cubeSat.getSDStatus();
+```
 
 
 
