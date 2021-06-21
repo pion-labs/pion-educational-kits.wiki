@@ -156,6 +156,14 @@ A função getSirenState deve ser utilizada para retornar o estado atual da sire
 int estadoSirene = cubeSat.getSirenState();
 ```
 
+### `uint32_t getSerialNumber()`
+A função getSerialNumber deve ser utilizada para retornar um valor do tipo float, correspondente ao número de série do Kit. 
+
+```C++
+// Retorna o número de série do kit e armazena em uma variável do tipo long.
+long numSerie= canSat.getSerialNumber();
+```
+
 
 
 
