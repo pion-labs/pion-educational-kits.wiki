@@ -58,7 +58,7 @@ float aceleracaoZ = cubeSat.getAccelerometer(2);
 
 ```
 
-### `float float getGyroscope(uint8_t)`
+### `float getGyroscope(uint8_t)`
 A função getGyroscope retorna um valor do tipo float correspondente a leitura do giroscópio triaxial. A medida, em  graus por segundo (graus/s), pode ser adqurida nos 3 eixos do sensor (X , Y e Z) e representa a velocidade angular em cada eixo.
 
 ```C++
@@ -73,7 +73,7 @@ float velAngularZ = canSat.getGyroscope(2);
 
 ```
 
-### `float float getMagnetometer(uint8_t)`
+### `float getMagnetometer(uint8_t)`
 A função getMagnetometer retorna um valor do tipo float correspondente a leitura do magnetômetro triaxial. A medida, em  micro Tesla (μT), pode ser adqurida nos 3 eixos do sensor (X , Y e Z) e representa a intensidade do campo magnético em cada eixo.
 
 ```C++
@@ -114,3 +114,49 @@ canSat.setLed(ALL);
 canSat.setLed(ALL_OFF);
 
 ```
+
+### `void buzzer(uint16_t)`
+Essa função pode ser utilizada para acionar o buzzer por uma duração de tempo específica. A duração da sirene deve ser descrita em milisegundos.
+
+```C++
+// Configura a sirene ligada por 7 segundos.
+canSat.buzzer(7000);
+
+```
+
+### `void doBeeps(uint8_t, uint16_t, uint16_t)`
+A função doBeeps pode ser utilizada para acionar o sirene múltiplas vezes em uma sequência pré-definda. Nesse caso, devem ser descritas a quantidade de repetições `times`, a duração de acionamento `duration` e o intervalo entre cada acionamento `interval`.
+
+```C++
+// Por 5 vezes consecultivas, a sirene será acionada por 3 segundos, e ficará desligada durante 1 segundo. 
+cubeSat.doBeeps(5,3000,1000);
+
+```
+
+### `void toggleSiren()`
+A função toggleSiren pode ser utilizada para alterar o estado da sirene em ativado e desativado. Em ativado, a sirene fará dois acionamentos a cada 1. segundo. Quando desligada, nenhum sinal sonoro será emitido.
+
+```C++
+// Alterna o estado da sirene. 
+canSat.toggleSiren();
+```
+
+### `SirenState_t getSirenState()`
+A função getSirenState deve ser utilizada para retornar o estado atual da sirene. A tabela a seguir descreve todos as condições possíveis.
+
+| Nome| Valor| Descrição|
+| --- |   :---:  | :---:|
+| ALARM_OFF | 0 | A sirene está desligada
+| ALARM_SIREN | 1 | A sirene está ativada
+| ALARM_ERROR | 2 | Erro de inicialização
+| ALARM_LOW_BATTERY| 3 | Indicação de baixa bateria
+
+```C++
+// Retorna o estado atual da sirene e armazena em uma variável do tipo int.
+int estadoSirene = cubeSat.getSirenState();
+```
+
+
+
+
+
