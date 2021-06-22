@@ -24,7 +24,8 @@ Todo o processamento de leitura dos sensores e controle de eventos como atuaçã
 - [uint32_t getSerialNumber()](https://github.com/pion-labs/pion-educational-kits/wiki/Documenta%C3%A7%C3%A3o-do-Software#uint32_t-getserialnumber)
 - [SDStatus_t getSDStatus()](https://github.com/pion-labs/pion-educational-kits/wiki/Documenta%C3%A7%C3%A3o-do-Software#sdstatus_t-getsdstatus)
 - [void createSDLogTask()](https://github.com/pion-labs/pion-educational-kits/wiki/Documenta%C3%A7%C3%A3o-do-Software#void-createsdlogtask)
-- [void toggleSD()](https://github.com/pion-labs/pion-educational-kits/wiki/Documenta%C3%A7%C3%A3o-do-Software#void-togglesd)
+- [void activateSDLog()](https://github.com/pion-labs/pion-educational-kits/wiki/Documenta%C3%A7%C3%A3o-do-Software#void-activatesdlog)
+- [void deactivateSDLog()](https://github.com/pion-labs/pion-educational-kits/wiki/Documenta%C3%A7%C3%A3o-do-Software#void-deactivatesdlog)
 - [void createLogOnSD()](https://github.com/pion-labs/pion-educational-kits/wiki/Documenta%C3%A7%C3%A3o-do-Software#void-createlogonsd)
 - [void logOnSDFile()](https://github.com/pion-labs/pion-educational-kits/wiki/Documenta%C3%A7%C3%A3o-do-Software#void-logonsdfile)
 
@@ -307,11 +308,11 @@ void setup(){
 }
 ```
 
-### `void toggleSD()`
+### `void activateSDLog()`
 
-Essa função somente deve ser utilizada se você já utilizou `createSDLogTask()` no seu `void setup()` para criar a **Thread**, ou a aplicação em paralelo ao seu código, que realizará o armazenamento dos dados. 
+Inicializa a gravação que acontece em paralelo ao código que está sendo executado e armazena os dados no arquivo a cada 500 millisegundos.
 
-**Atenção:** Essa função é um **toggle**, quando excecutada uma vez inicializa a gravação e quando executada novamente finaliza. 
+**Atenção:** Essa função somente deve ser utilizada se você já utilizou `createSDLogTask()` no seu `void setup()` e consequentemente cria um arquivo novo para cada vez em que o armazenamento é ativado.
 
 ```C++
 void setup(){
@@ -320,15 +321,38 @@ void setup(){
   cubeSat.createSDLogTask();
 }
 void loop(){
-  //Liga a gravação a cada meio segundo por 30 segundos e depois desliga
-  cubeSat.toggleSD();
+  // Liga a gravação a cada meio segundo por 30 segundos
+  cubeSat.activateSDLog();
+  // Libera o sistema para fazer outras ações por 30000 millisegundos
   delay(30000);
-  cubeSat.toggleSD();
+  // Desativa a gravação 
+  cubeSat.deactivateSDLog();
 }
 ```
-Verifique os [Conceitos Avaçados](https://) para modificar a função que define o que é armazenado pelo sistema.
+*Para modificar o que é gravado pode-se no seu arquivo `.ino` [sobresecrever a função appendSDFile() como na documentação de conceitos avançados.](https://github.com/pion-labs/pion-educational-kits/wiki/Software-Advanced#void-appendfilefsfs--const-char--ticktype_t)
 
+### `void deactivateSDLog()`
 
+Finaliza a gravação que acontece em paralelo ao código que está sendo executado. 
+
+**Atenção:** Essa função somente deve ser utilizada se você já utilizou `createSDLogTask()` no seu `void setup()` e um `activateSDLog()` anteriormente.
+
+```C++
+void setup(){
+  // Inicializa seu cubeSat, e seus periféricos  
+  cubeSat.init();
+  cubeSat.createSDLogTask();
+}
+void loop(){
+  // Liga a gravação a cada meio segundo por 30 segundos
+  cubeSat.activateSDLog();
+  // Libera o sistema para fazer outras ações por 30000 millisegundos
+  delay(30000);
+  // Desativa a gravação 
+  cubeSat.deactivateSDLog();
+}
+```
+*Para modificar o que é gravado pode-se no seu arquivo `.ino` [sobresecrever a função appendSDFile() como na documentação de conceitos avançados.](https://github.com/pion-labs/pion-educational-kits/wiki/Software-Advanced#void-appendfilefsfs--const-char--ticktype_t)
 ### `void createLogOnSD()`
 
 Essa função somente deve ser utilizada quando você deseja utilizar o armazenamento de dados. Ela deve estar no seu `void setup()` para criar o arquivo em seu cartão SD onde será realizado o armazenamento. 
