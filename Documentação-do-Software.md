@@ -378,6 +378,7 @@ Essa função somente deve ser utilizada se você já utilizou `createLogOnSD()`
 void setup(){
   // Inicializa seu cubeSat, e seus periféricos  
   cubeSat.init();
+  // Cria o arquivo para armazenamento no cartão SD
   cubeSat.createLogOnSD();
 }
 
