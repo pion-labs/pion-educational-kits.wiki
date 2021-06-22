@@ -270,6 +270,8 @@ A classe de armazenamento de dados ou `Storage` possui duas funções que podem 
 
 O sistema de dados cria sempre um arquivo do tipo CSV para o armazenamento dos dados, a presença de um cabeçalho no arquivo ajuda o usuário a compreender melhor a posição dos dados em seu arquivo e a leitura posterior por softwares como `Excel` e `Google Sheets`. Essa função pode ser modificada para acomodar dados gerados pelo usuário.
 
+**Atenção: **para sobrescrever essa função também é necessário incluir a biblioteca `FS` para o FileSystem com `#include "FS.h"`
+
 ```C++
 // Função Original
 void createFileFirstLine(fs::FS &fs, const char * path){
@@ -289,7 +291,7 @@ void createFileFirstLine(fs::FS &fs, const char * path){
   if(file.println(message)){
     Serial.println("Escrita Começou");
   } else {
-      Serial.println("Falha na escrita");
+    Serial.println("Falha na escrita");
   }
   // Fecha o arquivo
   file.close();
@@ -313,7 +315,7 @@ void createFileFirstLine(fs::FS &fs, const char * path){
   if(file.println(message)){
     Serial.println("Escrita Começou");
   } else {
-      Serial.println("Falha na escrita");
+    Serial.println("Falha na escrita");
   }
   // Fecha o arquivo
   file.close();
@@ -372,7 +374,7 @@ void appendFile(fs::FS &fs, const char * path, TickType_t time){
   file.close();
 }
 
-// Função Modicada para acompanhar o cabeçalho definido anteriormente
+// Função Modicada para armazenamento
 void appendFile(fs::FS &fs, const char * path, TickType_t time){
   //Abre o arquivo do SD para a memória RAM
   File file = fs.open(path, FILE_APPEND);
@@ -383,13 +385,13 @@ void appendFile(fs::FS &fs, const char * path, TickType_t time){
   // Salva no CSV o dado, seguido de uma vírgula. 
   file.print(time);
   file.write(',');
-  file.print(Sensors::temperature);
+  file.print(cubeSat.getTemperature());
   file.write(',');
-  file.print(Sensors::humidity);
+  file.print(cubeSat.getHumidity());
   file.write(',');
-  file.print(Sensors::CO2Level);
+  file.print(cubeSat.getCO2Level());
   file.write(',');
-  file.println(System::battery);
+  file.println(cubeSat.getBattery());
   // Fecha o arquivo
   file.close();
 }
