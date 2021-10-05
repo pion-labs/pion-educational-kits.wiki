@@ -189,7 +189,7 @@ A função setRGB configura os LEDs RGB presentes na placa de interface de acord
 | GREEN | 2 |
 | BLUE | 3 |
 | WHITE | 4 |
-| PINK | 5 |
+| PURPLE | 5 |
 
 ```C++
 
