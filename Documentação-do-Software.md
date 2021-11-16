@@ -111,8 +111,8 @@ float umidade = cubeSat.getHumidity();
 A função getPressure retorna um valor do tipo float correspondente a leitura do sensor de pressão atmosférica. A unidade de medida padrão é em Pascal (Pa).
 
 ```C++
-// Realiza a leitura de Pressão, Pa, e armazena em uma variável do tipo float.
-float pressãoAtm = canSat.getPressure();
+// Realiza a leitura de Pressão, em Pa, e armazena em uma variável do tipo float.
+float pressaoAtmosferica = canSat.getPressure();
 
 ```
 
