@@ -42,8 +42,7 @@ Para maiores informações, acesse o datasheet [ESP32](https://www.espressif.com
 # Diagrama de Pinos
 Cada placa do CubeSat possui um barramento de conectores empilháveis com 40 pinos. Os conectores tem por objetivo conectar, de maneira dinâmica, os diferentes subsistemas do CubeSat, e permitir futuras customizações e/ou expansões.
 
-![](https://firebasestorage.googleapis.com/v0/b/classroom-e67ad.appspot.com/o/Images%2FCube_Pinout.png?alt=media&token=c97748f9-1377-4f86-bc6a-69e2087c1fb3)
-
+![image](https://user-images.githubusercontent.com/12818111/154729896-ee2f3b59-1d47-447d-808f-3b531ed00046.png)
 
 | Terminal | Descrição | Terminal | Descrição | Terminal | Descrição | Terminal | Descrição |
 |  :---: |   :---:   | :---: |   :---:   |   :---:   |   :---:   |   :---:   |   :---:   |
@@ -63,6 +62,7 @@ Cada placa do CubeSat possui um barramento de conectores empilháveis com 40 pin
 Além do barramento, o CubeSat possui uma área de expansão localizada placa de Computador de Bordo, permitindo maiores customizações.
 
 ![](https://firebasestorage.googleapis.com/v0/b/classroom-e67ad.appspot.com/o/Images%2FCube_Expansion.png?alt=media&token=a8ba8295-fc1c-47ee-a833-a7a74f71068e)
+
 
 # Dimensões
 
