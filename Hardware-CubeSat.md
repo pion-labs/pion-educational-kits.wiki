@@ -61,8 +61,6 @@ Cada placa do CubeSat possui um barramento de conectores empilháveis com 40 pin
 
 Além do barramento, o CubeSat possui uma área de expansão localizada placa de Computador de Bordo, permitindo maiores customizações.
 
-![](https://firebasestorage.googleapis.com/v0/b/classroom-e67ad.appspot.com/o/Images%2FCube_Expansion.png?alt=media&token=a8ba8295-fc1c-47ee-a833-a7a74f71068e)
-
 
 # Dimensões
 
@@ -78,11 +76,12 @@ A estrutura do PION CubeSat Educacional foi projetada para acomodar, integrar e 
 
 A vista superior da estrutura central esta representada a seguir.
 
-![](https://firebasestorage.googleapis.com/v0/b/classroom-e67ad.appspot.com/o/Images%2FCube_Structure.png?alt=media&token=1f0fb345-db9a-46ce-a21b-466399a87ed5)
+![image](https://user-images.githubusercontent.com/12818111/154732299-aeddb213-58e6-411f-b522-2da3c390d0fc.png)
 
 ## Dimensões - Placas
 
 As quatro placas que compõem o Kit educacional possuem as mesmas dimensões, permitindo o adequadro empilhamento e integração com a estrutura.
 
-![](https://firebasestorage.googleapis.com/v0/b/classroom-e67ad.appspot.com/o/Images%2FCube_Dimensions.png?alt=media&token=ab082b84-c6dc-4123-afe4-a0aca58e96c4)
+![image](https://user-images.githubusercontent.com/12818111/154732361-44881c4b-bc84-4bc5-a070-e687937be5ee.png)
+
 
