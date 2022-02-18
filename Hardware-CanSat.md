@@ -45,7 +45,7 @@ Cada placa do CanSat possui três conectores empilháveis de 20 pinos. Os conect
 
 Os conectores são dividos em 3 grupos, A, B e C, sendo que cada um possui uma pinagem única.
 
-![](https://firebasestorage.googleapis.com/v0/b/classroom-e67ad.appspot.com/o/Images%2FCan_Pinout.png?alt=media&token=af59c395-4117-4231-a449-79afba5b9bc0)
+![image](https://user-images.githubusercontent.com/12818111/154730022-9d1e5465-d6e3-418f-be78-ba9acabddfc0.png)
 
 
 <table>
