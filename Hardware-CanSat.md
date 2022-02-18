@@ -112,11 +112,11 @@ A estrutura do PION CanSat Educacional foi projetada para acomodar, integrar e p
 
 A vista superior da estrutura central esta representada a seguir.
 
-![](https://firebasestorage.googleapis.com/v0/b/classroom-e67ad.appspot.com/o/Images%2FCan_Structure.png?alt=media&token=07910d55-afaf-46d5-9d46-a0e681d86a1c) 
+![image](https://user-images.githubusercontent.com/12818111/154730178-b0ca63e5-c33d-46a3-8f6f-9ab13ad7a606.png)
 
 ## Dimensões - Placas
 
 As quatro placas que compõem o Kit educacional possuem as mesmas dimensões, permitindo o adequadro empilhamento e integração com a estrutura.
 
-![](https://firebasestorage.googleapis.com/v0/b/classroom-e67ad.appspot.com/o/Images%2FCan_Dimensions.png?alt=media&token=6962ac7b-37d8-4034-b735-3717fbda45db)
+![image](https://user-images.githubusercontent.com/12818111/154730226-bc7f29a5-8e9b-4009-a592-24765b83a39d.png)
 
