@@ -44,6 +44,7 @@ Cada placa do CubeSat possui um barramento de conectores empilháveis com 40 pin
 
 ![](https://firebasestorage.googleapis.com/v0/b/classroom-e67ad.appspot.com/o/Images%2FCube_Pinout.png?alt=media&token=c97748f9-1377-4f86-bc6a-69e2087c1fb3)
 
+
 | Terminal | Descrição | Terminal | Descrição | Terminal | Descrição | Terminal | Descrição |
 |  :---: |   :---:   | :---: |   :---:   |   :---:   |   :---:   |   :---:   |   :---:   |
 | 1 | 3V3| 11 | N/C - Não Conectado| 21| N/C - Não Conectado| 31 | GPI34 - Sensor de Luminosidade|
